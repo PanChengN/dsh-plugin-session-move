@@ -1,0 +1,5 @@
+# 移动会话到其他工作区：插入主机半（会话日志迁移 + 工作区归属更新 + HTTP 端点）。
+# 客户端半（会话菜单行 + 选择目标工作区的对话框）由 package.json 的 dsh.client 声明自动发现。
+- insert:
+    - id: session-move
+      name: '@local/dsh-bundle-session-move'

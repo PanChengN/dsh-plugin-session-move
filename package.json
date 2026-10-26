@@ -1,0 +1,54 @@
+{
+  "name": "@local/dsh-bundle-session-move",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "在侧栏会话菜单里增加「移动到工作区」：把对话的会话日志、工作区归属与工作目录一起迁移到另一个工作区。",
+  "license": "MIT",
+  "author": "NIUpc <niupancheng@163.com> (https://github.com/PanChengN)",
+  "icon": "./icon.svg",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "cordis",
+    "workspace",
+    "session-move"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PanChengN/dsh-plugin-session-move.git"
+  },
+  "homepage": "https://github.com/PanChengN/dsh-plugin-session-move#readme",
+  "bugs": {
+    "url": "https://github.com/PanChengN/dsh-plugin-session-move/issues"
+  }
+}
