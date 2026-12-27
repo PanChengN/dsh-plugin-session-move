@@ -1,9 +1,12 @@
 {
   "name": "@local/dsh-bundle-session-move",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "在侧栏会话菜单里增加「移动到工作区」：把对话的会话日志、工作区归属与工作目录一起迁移到另一个工作区。",
+  "description": "在侧栏会话菜单里增加「移动到工作区」：更新对话的工作区归属与工作目录，支持 DSH 0.4。",
+  "scripts": {
+    "test": "node --test"
+  },
   "license": "MIT",
   "author": "NIUpc <niupancheng@163.com> (https://github.com/PanChengN)",
   "icon": "./icon.svg",
@@ -30,6 +33,9 @@
     "README.md",
     "LICENSE"
   ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
