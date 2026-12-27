@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Move conversation to workspace",
-    "description": "Adds “Move to workspace…” to the sidebar session menu: relocates a conversation's session log and workspace membership to another workspace, and continues it in that directory."
+    "description": "Adds “Move to workspace…” to the sidebar session menu: updates a conversation's workspace membership and directory so it continues in the target workspace's main directory."
   }
 }
